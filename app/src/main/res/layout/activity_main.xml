@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background"
+    android:fitsSystemWindows="true"
+    android:orientation="horizontal">
+
+    <!-- Left: the simulated car -->
+    <ScrollView
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="2"
+        android:background="@color/panel">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/simulator"
+                android:textColor="@color/text_quiet"
+                android:textSize="14sp" />
+
+            <TextView
+                android:id="@+id/speed_text"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/text"
+                android:textSize="34sp" />
+
+            <TextView
+                android:id="@+id/car_text"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:lineSpacingExtra="4dp"
+                android:textColor="@color/text"
+                android:textSize="15sp" />
+
+            <SeekBar
+                android:id="@+id/speed_slider"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:contentDescription="@string/speed_slider"
+                android:max="120" />
+
+            <RadioGroup
+                android:id="@+id/gears"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+                <RadioButton android:id="@+id/gear_p" style="@style/GearButton" android:text="P" />
+                <RadioButton android:id="@+id/gear_r" style="@style/GearButton" android:text="R" />
+                <RadioButton android:id="@+id/gear_n" style="@style/GearButton" android:text="N" />
+                <RadioButton android:id="@+id/gear_d" style="@style/GearButton" android:text="D" />
+            </RadioGroup>
+
+            <Button
+                android:id="@+id/arrive"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/arrive"
+                android:textAllCaps="false" />
+
+            <Switch android:id="@+id/left_busy" style="@style/CarSwitch" android:text="@string/left_busy" />
+            <Switch android:id="@+id/raining" style="@style/CarSwitch" android:text="@string/raining" />
+            <Switch android:id="@+id/traffic_lane" style="@style/CarSwitch" android:text="@string/traffic_lane" />
+            <Switch android:id="@+id/child_lock" style="@style/CarSwitch" android:text="@string/child_lock" />
+            <Switch android:id="@+id/crash" style="@style/CarSwitch" android:text="@string/crash" />
+            <Switch android:id="@+id/speed_failed" style="@style/CarSwitch" android:text="@string/speed_failed" />
+            <Switch android:id="@+id/speak_replies" style="@style/CarSwitch" android:text="@string/speak_replies" />
+
+            <Button
+                android:id="@+id/reset"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/reset"
+                android:textAllCaps="false" />
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- Right: the assistant -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="3"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:id="@+id/banner"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:accessibilityLiveRegion="polite"
+            android:padding="12dp"
+            android:textColor="#FFFFFFFF"
+            android:textSize="17sp" />
+
+        <ScrollView
+            android:id="@+id/transcript_scroll"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_marginBottom="8dp"
+            android:layout_marginTop="8dp"
+            android:layout_weight="1">
+
+            <TextView
+                android:id="@+id/transcript"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:lineSpacingExtra="4dp"
+                android:textColor="@color/text"
+                android:textSize="17sp" />
+        </ScrollView>
+
+        <HorizontalScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <LinearLayout
+                android:id="@+id/suggestions"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal" />
+        </HorizontalScrollView>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <EditText
+                android:id="@+id/input"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:hint="@string/input_hint"
+                android:imeOptions="actionSend|flagNoExtractUi"
+                android:inputType="textCapSentences"
+                android:minHeight="48dp"
+                android:textColor="@color/text"
+                android:textColorHint="@color/text_quiet" />
+
+            <Button
+                android:id="@+id/send"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/send"
+                android:textAllCaps="false" />
+
+            <Button
+                android:id="@+id/talk"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/talk"
+                android:textAllCaps="false" />
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/prototype_note"
+            android:textColor="@color/text_quiet"
+            android:textSize="12sp" />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background">#FF0F1419</color>
+    <color name="panel">#FF1B232C</color>
+    <color name="text">#FFF2F5F7</color>
+    <color name="text_quiet">#FFAEBAC5</color>
+    <color name="driver">#FF8EC5FF</color>
+    <!-- Banner backgrounds, all used with white text. -->
+    <color name="allowed">#FF1B6E3C</color>
+    <color name="caution">#FF8A5200</color>
+    <color name="blocked">#FFB3261E</color>
+    <color name="neutral">#FF33404D</color>
+</resources>

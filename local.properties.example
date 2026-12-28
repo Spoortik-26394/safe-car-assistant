@@ -1,0 +1,4 @@
+# Optional, for the terminal version only. Copy the line below into local.properties, which Git ignores.
+# Android Studio also keeps sdk.dir in that file, so add to it rather than replacing it.
+# Calls are simulated. 911 and other short numbers are refused.
+emergency.contact=

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Safe Car Assistant</string>
+    <string name="prototype_note">Prototype: the car, places and calls are simulated. In a real emergency, call 911 yourself.</string>
+    <string name="simulator">Simulated car</string>
+    <string name="speed_failed">Speed sensor failed</string>
+    <string name="raining">Raining</string>
+    <string name="left_busy">Cyclist on the left</string>
+    <string name="traffic_lane">In a traffic lane</string>
+    <string name="child_lock">Child lock on</string>
+    <string name="crash">Crash detected</string>
+    <string name="speak_replies">Speak replies</string>
+    <string name="arrive">Arrive at stop</string>
+    <string name="reset">Reset</string>
+    <string name="input_hint">Type what the driver says</string>
+    <string name="send">Send</string>
+    <string name="talk">Talk</string>
+    <string name="no_speech">Speech input isn\'t available on this device. Please type instead.</string>
+    <string name="speed_slider">Speed</string>
+</resources>

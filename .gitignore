@@ -1,0 +1,7 @@
+.gradle/
+build/
+.kotlin/
+.idea/
+*.iml
+# Holds your SDK path and test phone number. Never commit it.
+local.properties
