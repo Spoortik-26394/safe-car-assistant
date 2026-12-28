@@ -1,5 +1,7 @@
 # Safe Car Assistant
 
+[![Tests](https://github.com/Spoortik-26394/safe-car-assistant/actions/workflows/tests.yml/badge.svg)](https://github.com/Spoortik-26394/safe-car-assistant/actions/workflows/tests.yml)
+
 An Android car voice-assistant prototype where **language understanding can suggest an action, but only fixed safety rules can approve it**.
 
 > **Prototype only. Not for use in a real vehicle.** The car, places and phone calls are all simulated. It cannot contact emergency services. In a real US emergency, call 911 yourself.
